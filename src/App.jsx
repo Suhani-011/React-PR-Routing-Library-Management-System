@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom"
-import Navbar from "./Components/Navbar"
+import Navbar from "./components/Navbar"
+// changed
 import Home from "./pages/Home"
 import AddBook from "./pages/AddBook"
 import DisplayBook from "./pages/DisplayBook"
